@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+            margin: 0;
+            padding: 0;
+        }
+          html{
+            scroll-behavior: smooth;
+        }
+    
+    
+    nav{
+            background-color: transparent;
+            position: fixed;
+            width: 100%;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 35px;
+            justify-content: center;
+        }
+          #home{
+            background-image: url("./home1.jpg") ;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+        }
+          
+          #About{
+            background-image: url("./About\ 2.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+        }
+          #events{
+            background-image: url("./home.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+            padding: 100px;
+        }
+        
+         #News{
+            background-image: url("./home1.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            display: flex;align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            font-size: 30px;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: aliceblue;
+           
+        }
+         .hero h1 {
+            font-size: 80px;
+        }
+
+        .hero p {
+            font-size: 30px;
+        }
+        .image img {
+            width: 300px;
+            padding: 100px;
+        }
+        
+        .fr{
+            width: 180px;
+            height: 300px;
+            border: 3px solid black;
+            padding: 30px;
+            background-color: #fff;
+        }
+        .se{
+            width: 180px;
+            height: 300px;
+            border: 3px solid black;
+            padding: 30px;
+            background-color: #fff;
+        }
+        .th{
+            width: 180px;
+            height: 300px;
+            border: 3px solid black;
+            padding: 30px;
+            background-color: #fff;
+        }
+        .News{
+            display: flex;
+            gap: 35px;
+            justify-content: center;
+        }
+       body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            width: 40%;
+            margin: 50px auto;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: grey;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+             #feedback{
+            background-image: url("./home1.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+        }
+
+
+       
+ 
+</style>
+
+<body>
+    <div id="home" >
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#News">News</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#feedback">feedback</a></li>
+            </ul>
+        </nav>
+         <div class="hero">
+        <div>
+            <h1>Explore Space</h1>
+            <p>Discover the universe beyond Earth</p>
+        </div>
+         </div>
+</div>
+
+
+    <div id="News">
+        <div class="News">
+            <div class="fr">
+                <img src="imap1.jpg" width="200px" height="150px">
+                <p>Launched September 24, 2025, IMAP will help researchers better understand the boundary of the heliosphere, a huge bubble created by the Sun surrounding and protecting our solar system.</p>
+            </div>
+            <div class="se">
+                <img src="tracers2.jpg" alt="" width="200px" height="150px">
+                <p>Launched July 23, 2025, TRACERS will study magnetic reconnection—when solar activity disrupts Earth’s magnetic field—to help scientists better understand and prepare for the effects of space weather.</p>
+            </div>
+            <div class="th">
+                <img src="dragonfly3.jpg" alt="" width="200px" height="150px">
+                <p>Dragonfly, the first-of-its-kind rotorcraft to explore another world, will fly to various locations on Saturn’s moon Titan and investigate the moon’s habitability.</p>
+            </div>
+            <div class="th">
+                <img src="nasa4.jpg" alt="" width="200px" height="150px">
+                <p>NASA Science missions circle the Earth, the Sun, the Moon, Mars, and many other destinations within our Solar System, including spacecraft that look out even further into our universe. !</p>
+            </div>
+           </div>
+        </div>
+    </div>
+    
+
+         <div id="events">
+            <marquee behavior="" direction="" bg color="" width="" height="200px" loop="" scrollamount="20ce="25 hspace="25" >
+                <h2 style="color: aliceblue;">IMAP </h2>
+                <img src="nasa4.jpg" alt="image" width="300px">
+                
+                <img src="dragonfly3.jpg" alt="image" width="300px">
+                
+                <img src="tracers2.jpg" alt="image" width="300px">
+
+
+            </marquee>
+
+
+         </div>
+         
+       
+             <div id="feedback">
+
+
+                <h2 style="text-align:center;">Contact Us</h2>
+
+    <table border="1">
+        <tr>
+            <td>Name</td>
+            <td><input type="text" placeholder="Enter your name"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="email" placeholder="Enter your email"></td>
+        </tr>
+        <tr>
+            <td>Phone</td>
+            <td><input type="tel" placeholder="Enter your phone number"></td>
+        </tr>
+        <tr>
+            <td>Message</td>
+            <td><textarea rows="4" placeholder="Your message"></textarea></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <button>Submit</button>
+            </td>
+        </tr>
+    </table>
+             </div>
+
+             
+         <div id="About">
+    
+      <div style="display: flex; align-items: center; margin-bottom: 50px; margin: 0; padding: 100px;">
+        
+        <div style="width: 500PX;">
+            <img src="home.jpg" style="width: 90%; border-radius: 10px;">
+        </div>
+
+        <div style="width: 50%; color: aliceblue;">
+            <h2>About Us</h2>
+            <p>
+                We are a creative team focused on building modern websites.
+                Our goal is to create simple and user-friendly designs.Artemis III Rocket Core Stage Moves to NASA Kennedy
+
+NASA’s SLS (Space Launch System) core stage for the Artemis III mission moves into the Vehicle Assembly Building at the agency’s Kennedy Space Center in Florida on Tuesday, April 28, 2026.
+            </p>
+        </div>
+
+    </div>
+    <div style="display: flex; align-items: center;">
+        
+    
+        <div style="width: 50%; color: aliceblue; padding: 100px;">
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to provide high-quality digital solutions
+                that help people and businesses grow online.From the earliest days of exploration, to the first steps on the Moon and the missions shaping our future, NASA represents the spirit of discovery that defines our nation. As the United States approaches its semiquincentennial, Freedom 250 highlights how innovation, courage, and scientific leadership have carried America forward — and how NASA continues to expand the frontier for the next generation.
+            </p>
+        </div>
+
+       
+        <div style="width: 450PX; text-align: right;">
+            <img src="home1.jpg" style="width: 90%; border-radius: 10PX;">
+        </div>
+
+    
+         </div>
+             
+
+
+
+         
+       
+          
+          
+
+   
+
+
+
+ 
+</body>
+</html>
